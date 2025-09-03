@@ -55,7 +55,7 @@
     "@angular/forms": "21.0.0-next.1",
     "@angular/localize": "21.0.0-next.1",
     "@angular/material": "21.0.0-next.1",
-    "@angular/ng-dev": "https://github.com/angular/dev-infra-private-ng-dev-builds.git#b991414e4f3ed15d99f4331b5353499434878374",
+    "@angular/ng-dev": "https://github.com/angular/dev-infra-private-ng-dev-builds.git#a7a11e2c313f29457d06b9a64aeda203d9baf707",
     "@angular/platform-browser": "21.0.0-next.1",
     "@angular/platform-server": "21.0.0-next.1",
     "@angular/router": "21.0.0-next.1",
